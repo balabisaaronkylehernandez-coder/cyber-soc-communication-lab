@@ -1,12 +1,1 @@
-You are part of a SOC team.
-
-A monitoring system triggered an alert:
-
-* Multiple failed login attempts
-* Suspicious IP: 192.168.1.100
-* Possible brute-force attack
-
-
-
-Your team must investigate, communicate, and respond using GitHub.
-
+The term "Privilege Escalation" refers to a situation where a user or attacker gains higher system access, such as root or administrator privileges, without proper authorization.
